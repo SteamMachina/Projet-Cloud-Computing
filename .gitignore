@@ -1,0 +1,17 @@
+# Valeurs sensibles
+terraform.tfvars
+
+# State Terraform (contient des données sensibles)
+*.tfstate
+*.tfstate.backup
+.terraform.tfstate.lock.info
+
+# Répertoire de plugins Terraform
+.terraform/
+
+# Plans générés
+*.tfplan
+
+# Fichiers OS
+.DS_Store
+Thumbs.db
